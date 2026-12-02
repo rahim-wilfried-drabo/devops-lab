@@ -20,6 +20,6 @@ spec:
     automated:
       enabled: true
       prune: false
-      selfHeal: true
+      selfHeal: false
     syncOptions:
       - CreateNamespace=false
