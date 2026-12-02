@@ -1,5 +1,5 @@
 pipeline {
-  agent any { label 'linux-docker' }
+  agent { label 'linux-docker' }
   
   options {
     skipDefaultCheckout(true)
