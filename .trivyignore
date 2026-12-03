@@ -1,0 +1,21 @@
+# CR-001 - Exception de securite approuvee par le formateur le 2026-12-03
+# Perimetre : CVE HIGH de l'image de base python:3.12-slim (debian 13.8), hors code applicatif.
+# Raison : correctifs non publies par Debian (statut affected / fix_deferred) a la date de la decision.
+# Exposition jugee faible : portail HTTP simple, utilisateur non-root 10001, capabilities supprimees,
+#   composants concernes (mount, nsenter, sqlite, QUIC, ncurses) non utilises par l'application.
+# Cas particulier : libzstd1 CVE-2026-124851 a un correctif ; acceptee temporairement, correction planifiee (CR-002).
+# Expiration : 2027-03-03 (90 jours). Revue mensuelle par le responsable securite.
+CVE-2025-69720 exp:2027-03-03
+CVE-2026-107494 exp:2027-03-03
+CVE-2026-119373 exp:2027-03-03
+CVE-2026-119374 exp:2027-03-03
+CVE-2026-119379 exp:2027-03-03
+CVE-2026-124709 exp:2027-03-03
+CVE-2026-124851 exp:2027-03-03
+CVE-2026-16742 exp:2027-03-03
+CVE-2026-54369 exp:2027-03-03
+CVE-2026-76642 exp:2027-03-03
+CVE-2026-78408 exp:2027-03-03
+CVE-2026-78409 exp:2027-03-03
+CVE-2026-78410 exp:2027-03-03
+CVE-2026-9538 exp:2027-03-03
