@@ -2,7 +2,7 @@ replicaCount: 3
 
 image:
   repository: ministry-portal
-  tag: ci
+  tag: "cr001-39d763f"
   pullPolicy: Never
 
 containerPort: 8000
